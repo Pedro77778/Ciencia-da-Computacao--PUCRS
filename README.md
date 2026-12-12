@@ -1,6 +1,6 @@
 # Ciencia-da-Computacao---PUCRS
 
-# 📚 Acervo de Estudos — Ciência da Computação (1º e 2º Semestres)
+# 📚 Acervo de Estudos — Ciência da Computação 
 
 Repositório público criado com o **único objetivo de acelerar os estudos** de estudantes de **Ciência da Computação** (ou áreas correlatas) que desejam revisar conteúdos, consultar ementas ou adiantar matérias durante a graduação.
 
