@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=Exercicio1
+comment1.params=args
+comment1.target=void\ main(java.lang.String[])
+comment2.params=num1\ num2\ num3
+comment2.target=boolean\ verificaDif(int,\ int,\ int)
+comment3.params=num1\ num2\ num3
+comment3.target=void\ decrescente(int,\ int,\ int)
+numComments=4

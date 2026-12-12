@@ -1,0 +1,638 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: https://fgmoraes.github.io/FSD_alunos/index.html
+Subject: Fundamentos de Sistemas Digitais
+Date: Thu, 08 Oct 2026 11:44:44 GMT
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--KhJnJMRmeZzIb5UpneVqdEP19BNfHe8P4FWBXfwDRS----"
+
+
+------MultipartBoundary--KhJnJMRmeZzIb5UpneVqdEP19BNfHe8P4FWBXfwDRS----
+Content-Type: text/html
+Content-ID: <frame-B1241670BFA98AE2AD900919794C7AE3@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://fgmoraes.github.io/FSD_alunos/index.html
+
+<!DOCTYPE html><html lang=3D"pt-BR"><head><meta http-equiv=3D"Content-Type"=
+ content=3D"text/html; charset=3DUTF-8"><link rel=3D"stylesheet" type=3D"te=
+xt/css" href=3D"cid:css-9ce46738-5a2b-4125-8ec6-90c1fa206aae@mhtml.blink" /=
+><link rel=3D"stylesheet" type=3D"text/css" href=3D"cid:css-c02bc3cf-69d2-4=
+e73-980b-51d8036c7f48@mhtml.blink" />
+ =20
+  <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D=
+1.0">
+  <title>Fundamentos de Sistemas Digitais</title>
+  <link href=3D"https://fgmoraes.github.io/estilo_disciplina.css" rel=3D"st=
+ylesheet" type=3D"text/css">
+  <!-- Localizacao dos arquivos (repositorio, figuras, fotos): ver ../nsesd=
+.js -->
+ =20
+ =20
+</head>
+<body>
+  <main class=3D"page">
+    <header class=3D"hero">
+      <a class=3D"home-link" href=3D"https://fgmoraes.github.io/index.html"=
+ target=3D"_top">
+        <img alt=3D"Home" data-figs=3D"home.png" src=3D"https://nsesd.pucrs=
+.br/moraes/figs/home.png"> P=C3=A1gina inicial
+      </a>
+      <h1>Fundamentos de Sistemas Digitais</h1>
+      <p>Material de apoio organizado por unidades, com l=C3=A2minas, lista=
+s de exerc=C3=ADcios, solu=C3=A7=C3=B5es e arquivos para atividades pr=C3=
+=A1ticas.</p>
+    </header>
+
+    <nav class=3D"quick-nav" aria-label=3D"Navega=C3=A7=C3=A3o r=C3=A1pida"=
+>
+      <a href=3D"https://fgmoraes.github.io/FSD_alunos/index.html#unidade-1=
+">Unidade 1</a>
+      <a href=3D"https://fgmoraes.github.io/FSD_alunos/index.html#unidade-2=
+">Unidade 2</a>
+      <a href=3D"https://fgmoraes.github.io/FSD_alunos/index.html#systemver=
+ilog-combinacional">SystemVerilog</a>
+      <a href=3D"https://fgmoraes.github.io/FSD_alunos/index.html#unidade-3=
+">Unidade 3</a>
+      <a href=3D"https://fgmoraes.github.io/FSD_alunos/index.html#unidade-4=
+">Unidade 4</a>
+    </nav>
+
+    <p class=3D"cronograma">
+      <a href=3D"https://sarc.pucrs.br/Default/Export.aspx?id=3D7eef6f83-55=
+dd-47dc-9ee9-408cb2f4e256&amp;ano=3D2026&amp;sem=3D2" target=3D"_blank" rel=
+=3D"noopener">Link para cronograma 2026/2</a>
+    </p>
+
+    <section class=3D"content-grid">
+      <article class=3D"section-card wide" id=3D"unidade-1">
+        <div class=3D"section-header">
+          <span class=3D"icon">01</span>
+          <div>
+            <h2>Unidade 1 =E2=80=94 =C3=81lgebra Booleana e Otimiza=C3=A7=
+=C3=A3o L=C3=B3gica</h2>
+            <p>Fundamentos de portas l=C3=B3gicas, =C3=A1lgebra booleana e =
+mapas de Karnaugh.</p>
+          </div>
+        </div>
+        <ul class=3D"link-list two-columns">
+          <li><a href=3D"https://fgmoraes.github.io/FSD_alunos/01_portas_lo=
+gicas.pdf" rel=3D"noopener" target=3D"_blank"><span><span class=3D"tag">PDF=
+</span>Apresenta=C3=A7=C3=A3o da Disciplina e Portas L=C3=B3gicas</span></a=
+></li>
+          <li><a href=3D"https://fgmoraes.github.io/FSD_alunos/01_exercicio=
+s_portas_logicas.pdf" rel=3D"noopener" target=3D"_blank"><span><span class=
+=3D"tag">PDF</span>Exerc=C3=ADcios sobre Portas L=C3=B3gicas</span></a></li=
+>
+          <li><a href=3D"https://fgmoraes.github.io/FSD_alunos/01_exercicio=
+s_portas_logicas_solucoes.pdf" rel=3D"noopener" target=3D"_blank"><span><sp=
+an class=3D"tag">PDF</span>Solu=C3=A7=C3=A3o dos Exerc=C3=ADcios sobre Port=
+as L=C3=B3gicas</span></a></li>
+          <li><a href=3D"https://fgmoraes.github.io/FSD_alunos/02_minimizac=
+ao_booleana.pdf" rel=3D"noopener" target=3D"_blank"><span><span class=3D"ta=
+g">PDF</span>=C3=81lgebra Booleana e Mapas de Karnaugh</span></a></li>
+          <li><a href=3D"https://fgmoraes.github.io/FSD_alunos/02_Exercicio=
+s_Simplificacao_Logica.pdf" rel=3D"noopener" target=3D"_blank"><span><span =
+class=3D"tag">PDF</span>Exerc=C3=ADcios de Simplifica=C3=A7=C3=A3o L=C3=B3g=
+ica</span></a></li>
+          <li><a href=3D"https://fgmoraes.github.io/FSD_alunos/02_Exercicio=
+s_Simplificacao_Logica_solucao.pdf" rel=3D"noopener" target=3D"_blank"><spa=
+n><span class=3D"tag">PDF</span>Solu=C3=A7=C3=A3o dos Exerc=C3=ADcios de Mi=
+nimiza=C3=A7=C3=A3o Booleana</span></a></li>
+          <li><a href=3D"https://fgmoraes.github.io/FSD_alunos/02_Exercicio=
+s_Mapa_Karnaugh.pdf" rel=3D"noopener" target=3D"_blank"><span><span class=
+=3D"tag">PDF</span>Exerc=C3=ADcios sobre Mapas de Karnaugh</span></a></li>
+        </ul>
+      </article>
+
+      <article class=3D"section-card wide" id=3D"unidade-2">
+        <div class=3D"section-header">
+          <span class=3D"icon">02</span>
+          <div>
+            <h2>Unidade 2 =E2=80=94 Circuitos Digitais Combinacionais</h2>
+            <p>Codificadores, decodificadores, comparadores, multiplexadore=
+s, PLA, ROM, aritm=C3=A9tica bin=C3=A1ria, ULA e multiplicadores.</p>
+          </div>
+        </div>
+        <ul class=3D"link-list two-columns">
+          <li><a href=3D"https://fgmoraes.github.io/FSD_alunos/03_combinaci=
+onais.pdf" rel=3D"noopener" target=3D"_blank"><span><span class=3D"tag">PDF=
+</span>Circuitos Combinacionais</span></a></li>
+          <li><a href=3D"https://fgmoraes.github.io/FSD_alunos/03_Exercicio=
+s_Circuitos_Combinacionais.pdf" rel=3D"noopener" target=3D"_blank"><span><s=
+pan class=3D"tag">PDF</span>Lista de Exerc=C3=ADcios de Circuitos Combinaci=
+onais</span></a></li>
+          <li><a href=3D"https://fgmoraes.github.io/FSD_alunos/03_Exercicio=
+s_Circuitos_Combinacionais_solucao.pdf" rel=3D"noopener" target=3D"_blank">=
+<span><span class=3D"tag">PDF</span>Solu=C3=A7=C3=A3o da Lista de Exerc=C3=
+=ADcios</span></a></li>
+          <li><a href=3D"https://fgmoraes.github.io/FSD_alunos/03_Laborator=
+io_Combinacionais_LOGISIM.pdf" rel=3D"noopener" target=3D"_blank"><span><sp=
+an class=3D"tag">PDF</span>Aula Pr=C3=A1tica com Logisim</span></a></li>
+          <li><a href=3D"https://fgmoraes.github.io/FSD_alunos/logisim-evol=
+ution-3.9.0-all.jar" rel=3D"noopener" target=3D"_blank"><span><span class=
+=3D"tag">JAR</span>Logisim Evolution 3.9.0</span></a></li>
+        </ul>
+      </article>
+
+      <article class=3D"section-card" id=3D"systemverilog-combinacional">
+        <div class=3D"section-header">
+          <span class=3D"icon">SV</span>
+          <div>
+            <h2>Circuitos Combinacionais com SystemVerilog</h2>
+            <p>Material introdut=C3=B3rio para modelagem e simula=C3=A7=C3=
+=A3o de circuitos combinacionais.</p>
+          </div>
+        </div>
+        <ul class=3D"link-list">
+          <li><a href=3D"https://fgmoraes.github.io/FSD_alunos/04_Introduca=
+o_SystemVerilog_Combinacionais.pdf" rel=3D"noopener" target=3D"_blank"><spa=
+n><span class=3D"tag">PDF</span>Introdu=C3=A7=C3=A3o =C3=A0 SystemVerilog</=
+span></a></li>
+          <li><a href=3D"https://fgmoraes.github.io/FSD_alunos/04_comb_sv_a=
+lunos.zip" rel=3D"noopener" target=3D"_blank"><span><span class=3D"tag">ZIP=
+</span>Material de Apoio para Simula=C3=A7=C3=A3o</span></a></li>
+        </ul>
+         <ul class=3D"link-list">
+          <li><a href=3D"https://fgmoraes.github.io/FSD_alunos/controlador_=
+semaforo.pdf" rel=3D"noopener" target=3D"_blank"><span><span class=3D"tag">=
+PDF</span>Exerc=C3=ADcio extra (1 pt)</span></a></li>
+          <li><a href=3D"https://fgmoraes.github.io/FSD_alunos/controlador_=
+semaforo.zip" rel=3D"noopener" target=3D"_blank"><span><span class=3D"tag">=
+ZIP</span>Material de Apoio para o Controlador de Semaforo</span></a></li>
+        </ul>
+      </article>
+
+      <article class=3D"section-card" id=3D"unidade-3">
+        <div class=3D"section-header">
+          <span class=3D"icon">03</span>
+          <div>
+            <h2>Unidade 3 =E2=80=94 Circuitos Digitais Sequenciais</h2>
+            <p>Latches, flip-flops, modelagem RTL e m=C3=A1quinas de estado=
+s finitos.</p>
+          </div>
+        </div>
+        <ul class=3D"link-list">
+          <li><a href=3D"https://fgmoraes.github.io/FSD_alunos/05_sequencia=
+is_RTL_SV.pdf" rel=3D"noopener" target=3D"_blank"><span><span class=3D"tag"=
+>PDF</span>Circuitos Sequenciais, RTL e Flip-Flops</span></a></li>
+          <li><a href=3D"https://fgmoraes.github.io/FSD_alunos/05_seq_sv_al=
+unos.zip" rel=3D"noopener" target=3D"_blank"><span><span class=3D"tag">ZIP<=
+/span>Material de Apoio para Flip-Flops e RTL</span></a></li>
+          <li><a href=3D"https://fgmoraes.github.io/FSD_alunos/06_sequencia=
+is_FSM_SV.pdf" rel=3D"noopener" target=3D"_blank"><span><span class=3D"tag"=
+>PDF</span>M=C3=A1quinas de Estados Finitos</span></a></li>
+          <li><a href=3D"https://fgmoraes.github.io/FSD_alunos/06_FSM_sv_al=
+unos.zip" rel=3D"noopener" target=3D"_blank"><span><span class=3D"tag">ZIP<=
+/span>Material de Apoio para FSMs</span></a></li>
+          <li><a href=3D"https://fgmoraes.github.io/FSD_alunos/exercicios_F=
+SD_U2_SV.pdf" rel=3D"noopener" target=3D"_blank"><span><span class=3D"tag">=
+PDF</span>Lista de Exerc=C3=ADcios das Unidades 2 e 3</span></a></li>
+          <li><a href=3D"https://fgmoraes.github.io/FSD_alunos/calc.zip" re=
+l=3D"noopener" target=3D"_blank"><span><span class=3D"tag">ZIP</span>Exerc=
+=C3=ADcio extra 2 - Material de apoio</span></a></li>
+        </ul>
+      </article>
+
+      <article class=3D"section-card wide" id=3D"unidade-4">
+        <div class=3D"section-header">
+          <span class=3D"icon">04</span>
+          <div>
+            <h2>Unidade 4 =E2=80=94 Projeto Guiado: NanoCPU</h2>
+            <p>Introdu=C3=A7=C3=A3o =C3=A0 arquitetura de computadores por =
+meio de um projeto guiado em SystemVerilog.</p>
+          </div>
+        </div>
+        <ul class=3D"link-list two-columns">
+          <li><a href=3D"https://fgmoraes.github.io/FSD_alunos/07_Nano_CPU.=
+pdf" rel=3D"noopener" target=3D"_blank"><span><span class=3D"tag">PDF</span=
+>L=C3=A2minas Utilizadas em Aula</span></a></li>
+          <li><a href=3D"https://fgmoraes.github.io/FSD_alunos/07_nano_cpu.=
+zip" rel=3D"noopener" target=3D"_blank"><span><span class=3D"tag">ZIP</span=
+>Material de Apoio para Simula=C3=A7=C3=A3o</span></a></li>
+        </ul>
+      </article>
+    </section>
+
+    <p class=3D"footer-note">Fernando Gehm Moraes - 06/agosto/2026.</p>
+  </main>
+
+
+<always-on-top-app><template shadowmode=3D"open"><html><head><meta http-equ=
+iv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8"><link rel=3D"sty=
+lesheet" type=3D"text/css" href=3D"cid:css-ce298b7f-48d9-4c4f-a8db-66dc12d9=
+48dc@mhtml.blink" /><link rel=3D"stylesheet" type=3D"text/css" href=3D"cid:=
+css-4c59fecd-239f-43e5-af3c-f9f50b20ed44@mhtml.blink" /></head><body><!----=
+><div class=3D"fixed z-999999 right-0" style=3D"top: 429px;"><!----></div> =
+<!----><!----> <!----> <section aria-live=3D"polite" aria-relevant=3D"addit=
+ions text" aria-atomic=3D"false" class=3D"svelte-rsmjm" tabindex=3D"-1" ari=
+a-label=3D"Notifications alt+T"><!----></section><!----></body></html></tem=
+plate></always-on-top-app></body></html>
+------MultipartBoundary--KhJnJMRmeZzIb5UpneVqdEP19BNfHe8P4FWBXfwDRS----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: cid:css-4c59fecd-239f-43e5-af3c-f9f50b20ed44@mhtml.blink
+
+@charset "utf-8";
+
+@property --tw-rotate-x { syntax: "*"; inherits: false; }
+
+@property --tw-rotate-y { syntax: "*"; inherits: false; }
+
+@property --tw-rotate-z { syntax: "*"; inherits: false; }
+
+@property --tw-skew-x { syntax: "*"; inherits: false; }
+
+@property --tw-skew-y { syntax: "*"; inherits: false; }
+
+@property --tw-divide-x-reverse { syntax: "*"; inherits: false; initial-val=
+ue: 0; }
+
+@property --tw-border-style { syntax: "*"; inherits: false; initial-value: =
+solid; }
+
+@property --tw-font-weight { syntax: "*"; inherits: false; }
+
+@property --tw-shadow { syntax: "*"; inherits: false; initial-value: 0 0 #0=
+000; }
+
+@property --tw-shadow-color { syntax: "*"; inherits: false; }
+
+@property --tw-shadow-alpha { syntax: "<percentage>"; inherits: false; init=
+ial-value: 100%; }
+
+@property --tw-inset-shadow { syntax: "*"; inherits: false; initial-value: =
+0 0 #0000; }
+
+@property --tw-inset-shadow-color { syntax: "*"; inherits: false; }
+
+@property --tw-inset-shadow-alpha { syntax: "<percentage>"; inherits: false=
+; initial-value: 100%; }
+
+@property --tw-ring-color { syntax: "*"; inherits: false; }
+
+@property --tw-ring-shadow { syntax: "*"; inherits: false; initial-value: 0=
+ 0 #0000; }
+
+@property --tw-inset-ring-color { syntax: "*"; inherits: false; }
+
+@property --tw-inset-ring-shadow { syntax: "*"; inherits: false; initial-va=
+lue: 0 0 #0000; }
+
+@property --tw-ring-inset { syntax: "*"; inherits: false; }
+
+@property --tw-ring-offset-width { syntax: "<length>"; inherits: false; ini=
+tial-value: 0; }
+
+@property --tw-ring-offset-color { syntax: "*"; inherits: false; initial-va=
+lue: #fff; }
+
+@property --tw-ring-offset-shadow { syntax: "*"; inherits: false; initial-v=
+alue: 0 0 #0000; }
+
+@property --tw-outline-style { syntax: "*"; inherits: false; initial-value:=
+ solid; }
+
+@property --tw-blur { syntax: "*"; inherits: false; }
+
+@property --tw-brightness { syntax: "*"; inherits: false; }
+
+@property --tw-contrast { syntax: "*"; inherits: false; }
+
+@property --tw-grayscale { syntax: "*"; inherits: false; }
+
+@property --tw-hue-rotate { syntax: "*"; inherits: false; }
+
+@property --tw-invert { syntax: "*"; inherits: false; }
+
+@property --tw-opacity { syntax: "*"; inherits: false; }
+
+@property --tw-saturate { syntax: "*"; inherits: false; }
+
+@property --tw-sepia { syntax: "*"; inherits: false; }
+
+@property --tw-drop-shadow { syntax: "*"; inherits: false; }
+
+@property --tw-drop-shadow-color { syntax: "*"; inherits: false; }
+
+@property --tw-drop-shadow-alpha { syntax: "<percentage>"; inherits: false;=
+ initial-value: 100%; }
+
+@property --tw-drop-shadow-size { syntax: "*"; inherits: false; }
+
+@property --tw-backdrop-blur { syntax: "*"; inherits: false; }
+
+@property --tw-backdrop-brightness { syntax: "*"; inherits: false; }
+
+@property --tw-backdrop-contrast { syntax: "*"; inherits: false; }
+
+@property --tw-backdrop-grayscale { syntax: "*"; inherits: false; }
+
+@property --tw-backdrop-hue-rotate { syntax: "*"; inherits: false; }
+
+@property --tw-backdrop-invert { syntax: "*"; inherits: false; }
+
+@property --tw-backdrop-opacity { syntax: "*"; inherits: false; }
+
+@property --tw-backdrop-saturate { syntax: "*"; inherits: false; }
+
+@property --tw-backdrop-sepia { syntax: "*"; inherits: false; }
+
+@property --tw-content { syntax: "*"; inherits: false; initial-value: ""; }
+------MultipartBoundary--KhJnJMRmeZzIb5UpneVqdEP19BNfHe8P4FWBXfwDRS----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: cid:css-ce298b7f-48d9-4c4f-a8db-66dc12d948dc@mhtml.blink
+
+@charset "utf-8";
+
+.cronograma { margin: -18px 0px 32px; padding: 12px 16px; border: 1px solid=
+ var(--border); border-radius: 12px; background: var(--surface-soft); font-=
+weight: 700; }
+
+.cronograma a { color: var(--primary-dark); }
+------MultipartBoundary--KhJnJMRmeZzIb5UpneVqdEP19BNfHe8P4FWBXfwDRS----
+Content-Type: image/webp
+Content-Transfer-Encoding: base64
+Content-Location: https://nsesd.pucrs.br/moraes/figs/home.png
+
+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
+
+------MultipartBoundary--KhJnJMRmeZzIb5UpneVqdEP19BNfHe8P4FWBXfwDRS----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://fgmoraes.github.io/estilo_disciplina.css
+
+@charset "utf-8";
+
+:root { --bg: #f5f7fb; --surface: #ffffff; --surface-soft: #eef4ff; --text:=
+ #162033; --muted: #5f6f89; --primary: #1947a3; --primary-dark: #0e2f73; --=
+border: #dce4f2; --shadow: 0 16px 40px rgba(22, 32, 51, 0.08); --radius: 18=
+px; }
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body { margin: 0px; background: radial-gradient(circle at left top, rgb(232=
+, 240, 255) 0px, rgb(245, 247, 251) 34%, rgb(255, 255, 255) 100%); color: v=
+ar(--text); font-family: Helvetica, Arial, Verdana, sans-serif; line-height=
+: 1.55; }
+
+a { color: inherit; }
+
+.page { width: min(1180px, 100% - 32px); margin: 0px auto; padding: 32px 0p=
+x 56px; }
+
+.hero { position: relative; overflow: hidden; display: grid; gap: 22px; mar=
+gin-bottom: 32px; padding: 36px; border: 1px solid var(--border); border-ra=
+dius: 28px; background: linear-gradient(135deg, rgba(25, 71, 163, 0.96), rg=
+ba(15, 35, 84, 0.96)), radial-gradient(circle at 90% 0%, rgba(255, 255, 255=
+, 0.42), transparent 28%); color: white; box-shadow: var(--shadow); }
+
+.hero::after { content: ""; position: absolute; right: -90px; bottom: -90px=
+; width: 260px; height: 260px; border-radius: 50%; background: rgba(255, 25=
+5, 255, 0.09); }
+
+.home-link { display: inline-flex; align-items: center; gap: 10px; width: m=
+ax-content; padding: 9px 14px; border: 1px solid rgba(255, 255, 255, 0.26);=
+ border-radius: 999px; color: white; text-decoration: none; font-size: 0.92=
+rem; font-weight: 700; background: rgba(255, 255, 255, 0.12); transition: t=
+ransform 180ms, background 180ms; }
+
+.home-link:hover { transform: translateY(-1px); background: rgba(255, 255, =
+255, 0.19); }
+
+.home-link img { width: 22px; height: 22px; }
+
+.hero h1 { position: relative; z-index: 1; margin: 0px; max-width: 820px; f=
+ont-size: clamp(2rem, 4.4vw, 4rem); line-height: 1; letter-spacing: -0.045e=
+m; }
+
+.hero p { position: relative; z-index: 1; max-width: 720px; margin: 0px; co=
+lor: rgba(255, 255, 255, 0.82); font-size: 1.05rem; }
+
+.quick-nav { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 32px=
+; }
+
+.quick-nav a { padding: 9px 14px; border: 1px solid var(--border); border-r=
+adius: 999px; background: rgba(255, 255, 255, 0.78); color: var(--primary-d=
+ark); text-decoration: none; font-size: 0.92rem; font-weight: 700; box-shad=
+ow: rgba(22, 32, 51, 0.04) 0px 8px 20px; }
+
+.quick-nav a:hover { border-color: rgb(157, 180, 228); background: white; }
+
+.content-grid { display: grid; grid-template-columns: repeat(12, 1fr); gap:=
+ 22px; }
+
+.section-card { grid-column: span 6; display: flex; flex-direction: column;=
+ min-height: 100%; border: 1px solid var(--border); border-radius: var(--ra=
+dius); background: rgba(255, 255, 255, 0.92); box-shadow: var(--shadow); ov=
+erflow: hidden; }
+
+.section-card.wide { grid-column: span 12; }
+
+.section-header { display: flex; align-items: flex-start; gap: 14px; paddin=
+g: 22px 24px 14px; }
+
+.icon { display: inline-grid; place-items: center; flex: 0 0 44px; width: 4=
+4px; height: 44px; border-radius: 14px; background: var(--surface-soft); co=
+lor: var(--primary); font-size: 1.32rem; }
+
+.section-header h2 { margin: 0px; color: var(--text); font-size: 1.28rem; l=
+ine-height: 1.2; }
+
+.section-header p { margin: 4px 0px 0px; color: var(--muted); font-size: 0.=
+95rem; }
+
+.link-list { display: grid; gap: 10px; margin: 0px; padding: 0px 24px 24px;=
+ list-style: none; }
+
+.link-list.two-columns { grid-template-columns: repeat(2, minmax(0px, 1fr))=
+; }
+
+.link-list a { display: flex; align-items: center; justify-content: space-b=
+etween; gap: 16px; min-height: 48px; padding: 12px 14px; border: 1px solid =
+rgb(230, 236, 247); border-radius: 14px; background: rgb(251, 252, 255); co=
+lor: rgb(36, 50, 75); text-decoration: none; font-weight: 700; transition: =
+transform 180ms, border-color 180ms, background 180ms, box-shadow 180ms; }
+
+.link-list a::after { content: "=E2=86=97"; flex: 0 0 auto; color: var(--pr=
+imary); font-weight: 800; }
+
+.link-list a:hover { transform: translateY(-2px); border-color: rgb(185, 20=
+1, 237); background: white; box-shadow: rgba(25, 71, 163, 0.1) 0px 12px 22p=
+x; }
+
+.tag { display: inline-block; margin-right: 8px; padding: 3px 8px; border-r=
+adius: 999px; background: rgb(238, 244, 255); color: var(--primary-dark); f=
+ont-size: 0.78rem; font-weight: 800; letter-spacing: 0.02em; }
+
+.footer-note { margin: 32px 0px 0px; padding: 18px 22px; border: 1px solid =
+var(--border); border-radius: var(--radius); background: rgba(255, 255, 255=
+, 0.78); color: var(--muted); font-size: 0.92rem; text-align: center; }
+
+@media (max-width: 820px) {
+  .page { width: min(100% - 22px, 720px); padding-top: 18px; }
+  .hero { padding: 26px; border-radius: 22px; }
+  .section-card, .section-card.wide { grid-column: span 12; }
+  .link-list.two-columns { grid-template-columns: 1fr; }
+}
+------MultipartBoundary--KhJnJMRmeZzIb5UpneVqdEP19BNfHe8P4FWBXfwDRS----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: cid:css-c02bc3cf-69d2-4e73-980b-51d8036c7f48@mhtml.blink
+
+@charset "utf-8";
+
+@property --tw-rotate-x { syntax: "*"; inherits: false; }
+
+@property --tw-rotate-y { syntax: "*"; inherits: false; }
+
+@property --tw-rotate-z { syntax: "*"; inherits: false; }
+
+@property --tw-skew-x { syntax: "*"; inherits: false; }
+
+@property --tw-skew-y { syntax: "*"; inherits: false; }
+
+@property --tw-divide-x-reverse { syntax: "*"; inherits: false; initial-val=
+ue: 0; }
+
+@property --tw-border-style { syntax: "*"; inherits: false; initial-value: =
+solid; }
+
+@property --tw-font-weight { syntax: "*"; inherits: false; }
+
+@property --tw-shadow { syntax: "*"; inherits: false; initial-value: 0 0 #0=
+000; }
+
+@property --tw-shadow-color { syntax: "*"; inherits: false; }
+
+@property --tw-shadow-alpha { syntax: "<percentage>"; inherits: false; init=
+ial-value: 100%; }
+
+@property --tw-inset-shadow { syntax: "*"; inherits: false; initial-value: =
+0 0 #0000; }
+
+@property --tw-inset-shadow-color { syntax: "*"; inherits: false; }
+
+@property --tw-inset-shadow-alpha { syntax: "<percentage>"; inherits: false=
+; initial-value: 100%; }
+
+@property --tw-ring-color { syntax: "*"; inherits: false; }
+
+@property --tw-ring-shadow { syntax: "*"; inherits: false; initial-value: 0=
+ 0 #0000; }
+
+@property --tw-inset-ring-color { syntax: "*"; inherits: false; }
+
+@property --tw-inset-ring-shadow { syntax: "*"; inherits: false; initial-va=
+lue: 0 0 #0000; }
+
+@property --tw-ring-inset { syntax: "*"; inherits: false; }
+
+@property --tw-ring-offset-width { syntax: "<length>"; inherits: false; ini=
+tial-value: 0; }
+
+@property --tw-ring-offset-color { syntax: "*"; inherits: false; initial-va=
+lue: #fff; }
+
+@property --tw-ring-offset-shadow { syntax: "*"; inherits: false; initial-v=
+alue: 0 0 #0000; }
+
+@property --tw-outline-style { syntax: "*"; inherits: false; initial-value:=
+ solid; }
+
+@property --tw-blur { syntax: "*"; inherits: false; }
+
+@property --tw-brightness { syntax: "*"; inherits: false; }
+
+@property --tw-contrast { syntax: "*"; inherits: false; }
+
+@property --tw-grayscale { syntax: "*"; inherits: false; }
+
+@property --tw-hue-rotate { syntax: "*"; inherits: false; }
+
+@property --tw-invert { syntax: "*"; inherits: false; }
+
+@property --tw-opacity { syntax: "*"; inherits: false; }
+
+@property --tw-saturate { syntax: "*"; inherits: false; }
+
+@property --tw-sepia { syntax: "*"; inherits: false; }
+
+@property --tw-drop-shadow { syntax: "*"; inherits: false; }
+
+@property --tw-drop-shadow-color { syntax: "*"; inherits: false; }
+
+@property --tw-drop-shadow-alpha { syntax: "<percentage>"; inherits: false;=
+ initial-value: 100%; }
+
+@property --tw-drop-shadow-size { syntax: "*"; inherits: false; }
+
+@property --tw-backdrop-blur { syntax: "*"; inherits: false; }
+
+@property --tw-backdrop-brightness { syntax: "*"; inherits: false; }
+
+@property --tw-backdrop-contrast { syntax: "*"; inherits: false; }
+
+@property --tw-backdrop-grayscale { syntax: "*"; inherits: false; }
+
+@property --tw-backdrop-hue-rotate { syntax: "*"; inherits: false; }
+
+@property --tw-backdrop-invert { syntax: "*"; inherits: false; }
+
+@property --tw-backdrop-opacity { syntax: "*"; inherits: false; }
+
+@property --tw-backdrop-saturate { syntax: "*"; inherits: false; }
+
+@property --tw-backdrop-sepia { syntax: "*"; inherits: false; }
+
+@property --tw-content { syntax: "*"; inherits: false; initial-value: ""; }
+------MultipartBoundary--KhJnJMRmeZzIb5UpneVqdEP19BNfHe8P4FWBXfwDRS----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: cid:css-9ce46738-5a2b-4125-8ec6-90c1fa206aae@mhtml.blink
+
+@charset "utf-8";
+
+.cronograma { margin: -18px 0px 32px; padding: 12px 16px; border: 1px solid=
+ var(--border); border-radius: 12px; background: var(--surface-soft); font-=
+weight: 700; }
+
+.cronograma a { color: var(--primary-dark); }
+------MultipartBoundary--KhJnJMRmeZzIb5UpneVqdEP19BNfHe8P4FWBXfwDRS------

@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prática de Prolog no SWISH</title>
+<style>
+body { max-width: 800px; margin: 0 auto; padding: 16px; font-family: Georgia, "Times New Roman", serif; font-size: 17px; line-height: 1.5; color: #222; background: #fff; }
+h1, h2, h3 { font-family: Arial, Helvetica, sans-serif; }
+pre { background: #f5f5f5; border: 1px solid #ddd; padding: 8px 10px; overflow-x: auto; font-size: 14px; }
+code { font-family: Consolas, "Courier New", monospace; font-size: 0.9em; }
+table { border-collapse: collapse; }
+th, td { border: 1px solid #ccc; padding: 4px 8px; text-align: left; }
+summary { cursor: pointer; font-weight: bold; }
+</style>
+</head>
+<body>
+
+<h1>Prática de Prolog no SWISH: grade curricular</h1>
+
+<h2>1. Preparando o ambiente</h2>
+
+<p>Usaremos o SWISH, uma versão on-line do SWI-Prolog: <a href="https://swish.swi-prolog.org/">https://swish.swi-prolog.org/</a>. Acesse o endereço e clique em <b>Program</b> para criar um programa novo. A tela fica dividida em três partes:</p>
+
+<ul>
+  <li><b>Esquerda:</b> o programa (base de conhecimento), com fatos e regras.</li>
+  <li><b>Direita, embaixo:</b> a consulta. Execute com o botão <b>Run!</b> ou com Ctrl+Enter.</li>
+  <li><b>Direita, em cima:</b> os resultados. Use <b>Next</b> para ver a próxima resposta e <b>Stop</b> para parar.</li>
+</ul>
+
+<p>Copie a base de conhecimento abaixo e cole na parte esquerda, substituindo o que estiver lá.</p>
+
+<pre>
+% ===== Base de conhecimento: grade curricular =====
+
+% aluno(Nome).
+aluno(ana).
+aluno(bruno).
+aluno(carla).
+aluno(diego).
+aluno(eva).
+
+% disciplina(Codigo, Nome, Semestre).
+disciplina(mat_disc, 'Matemática Discreta', 1).
+disciplina(alg1,     'Algoritmos I', 1).
+disciplina(alg2,     'Algoritmos II', 2).
+disciplina(poo,      'Programação Orientada a Objetos', 2).
+disciplina(logica,   'Lógica para Computação', 2).
+disciplina(estrut,   'Estruturas de Dados', 3).
+disciplina(lfa,      'Linguagens Formais e Autômatos', 3).
+disciplina(bd,       'Banco de Dados', 4).
+disciplina(compil,   'Compiladores', 5).
+disciplina(ia,       'Inteligência Artificial', 5).
+
+% requisito(Disciplina, PreRequisito).
+% Lê-se: "para cursar Disciplina é preciso ter sido aprovado em PreRequisito".
+requisito(alg2,   alg1).
+requisito(poo,    alg1).
+requisito(logica, mat_disc).
+requisito(estrut, alg2).
+requisito(lfa,    logica).
+requisito(bd,     estrut).
+requisito(compil, lfa).
+requisito(compil, estrut).
+requisito(ia,     logica).
+requisito(ia,     estrut).
+
+% leciona(Professor, Disciplina).
+leciona(helena, mat_disc).
+leciona(helena, logica).
+leciona(helena, lfa).
+leciona(marcos, alg1).
+leciona(marcos, alg2).
+leciona(marcos, estrut).
+leciona(paula,  poo).
+leciona(paula,  bd).
+leciona(paula,  ia).
+
+% aprovado(Aluno, Disciplina).
+aprovado(ana, mat_disc).   aprovado(ana, alg1).    aprovado(ana, alg2).
+aprovado(ana, logica).     aprovado(ana, poo).     aprovado(ana, estrut).
+aprovado(bruno, mat_disc). aprovado(bruno, alg1).  aprovado(bruno, poo).
+aprovado(carla, mat_disc). aprovado(carla, alg1).  aprovado(carla, alg2).
+aprovado(carla, logica).   aprovado(carla, lfa).
+aprovado(diego, mat_disc).
+aprovado(eva, mat_disc).   aprovado(eva, alg1).    aprovado(eva, alg2).
+aprovado(eva, logica).     aprovado(eva, estrut).  aprovado(eva, lfa).
+aprovado(eva, bd).
+
+% matriculado(Aluno, Disciplina).   (semestre atual)
+matriculado(ana, bd).
+matriculado(ana, ia).
+matriculado(bruno, estrut).
+matriculado(carla, compil).
+matriculado(diego, logica).
+matriculado(eva, compil).
+matriculado(eva, ia).
+</pre>
+
+<p>Para testar, execute a consulta abaixo. O resultado deve ser <code>N = 'Lógica para Computação', S = 2</code>.</p>
+
+<pre>disciplina(logica, N, S).</pre>
+
+<p>Lembre-se:</p>
+<ul>
+  <li><b>Átomos</b> começam com letra minúscula (<code>ana</code>, <code>alg1</code>) ou são escritos entre aspas simples (<code>'Algoritmos I'</code>).</li>
+  <li><b>Variáveis</b> começam com letra maiúscula ou com <code>_</code> (<code>X</code>, <code>Aluno</code>, <code>_</code>).</li>
+  <li>Toda cláusula termina com ponto.</li>
+  <li><code>false</code> significa "não foi possível provar a partir da base", e não "é falso no mundo real". Essa é a <b>hipótese do mundo fechado</b>.</li>
+</ul>
+
+<h2>2. Fatos e consultas simples</h2>
+
+<p><b>Exercício 1.</b> Em papel, desenhe o grafo de pré-requisitos: uma caixa para cada disciplina, organizadas por semestre, e uma seta de cada pré-requisito para a disciplina que ele libera. Use o desenho para conferir as respostas dos próximos exercícios.</p>
+
+<p>Nos exercícios 2 a 7, escreva uma consulta que responda à pergunta.</p>
+
+<p><b>Exercício 2.</b> A Ana foi aprovada em Lógica para Computação?</p>
+
+<p><b>Exercício 3.</b> O Diego foi aprovado em Algoritmos I? Explique o que significa o resultado.</p>
+
+<p><b>Exercício 4.</b> Em quais disciplinas o Bruno já foi aprovado? Use <b>Next</b> até acabarem as respostas.</p>
+
+<p><b>Exercício 5.</b> Quais são os pré-requisitos diretos de Compiladores?</p>
+
+<p><b>Exercício 6.</b> Quais disciplinas têm Algoritmos I como pré-requisito direto? Compare com a consulta do exercício anterior: foi preciso escrever um predicado novo?</p>
+
+<p><b>Exercício 7.</b> Quais são os <i>nomes</i> das disciplinas do 5º semestre? O código da disciplina não deve aparecer na resposta. Dica: use a variável anônima <code>_</code>.</p>
+
+<h2>3. Consultas compostas e negação</h2>
+
+<p>Uma consulta pode combinar vários objetivos:</p>
+
+<table>
+  <tr><th>Operador</th><th>Significado</th><th>Exemplo</th></tr>
+  <tr><td><code>,</code></td><td>E (conjunção)</td><td><code>aprovado(X, alg1), aprovado(X, poo)</code></td></tr>
+  <tr><td><code>;</code></td><td>OU (disjunção)</td><td><code>leciona(P, bd) ; leciona(P, ia)</code></td></tr>
+  <tr><td><code>\+</code></td><td>NÃO (negação por falha); também se escreve <code>not(...)</code></td><td><code>\+ aprovado(diego, alg1)</code></td></tr>
+  <tr><td><code>\=</code></td><td>os dois termos são diferentes (não unificam)</td><td><code>X \= Y</code></td></tr>
+  <tr><td><code>@&lt;</code></td><td>vem antes na ordem padrão (alfabética, para átomos)</td><td><code>X @&lt; Y</code></td></tr>
+</table>
+
+<p>Quando a mesma variável aparece em duas partes da consulta, ela precisa ter o mesmo valor nas duas. É assim que ligamos informações de fatos diferentes.</p>
+
+<p><b>Exercício 8.</b> Quais alunos foram aprovados em Lógica e em Algoritmos II?</p>
+
+<p><b>Exercício 9.</b> Quais disciplinas a professora Helena leciona? Mostre o nome completo e o semestre de cada uma.</p>
+
+<p><b>Exercício 10.</b> Quais alunos foram aprovados em alguma disciplina da professora Paula?</p>
+
+<p><b>Exercício 11.</b> Liste os pares de alunos diferentes que foram aprovados em LFA. Observe as respostas: há algo estranho? Depois, modifique a consulta para que cada par apareça uma única vez.</p>
+
+<p><b>Exercício 12.</b> Qual disciplina ainda não tem professor? Depois, inverta a ordem das duas partes da sua consulta e execute de novo. O resultado mudou? Por quê?</p>
+
+<p><b>Exercício 13.</b> A secretaria quer encontrar <b>matrículas irregulares</b>: o aluno está matriculado em uma disciplina, mas não foi aprovado em algum pré-requisito dela. Mostre o aluno, a disciplina e o pré-requisito que falta.</p>
+
+<h2>4. Regras</h2>
+
+<p>Uma regra tem <b>cabeça</b> e <b>corpo</b>: <code>cabeca :- corpo.</code> Lê-se: "a cabeça é verdadeira <i>se</i> o corpo for verdadeiro". O corpo de uma regra é exatamente o tipo de consulta que você escreveu na seção anterior. Por exemplo:</p>
+
+<pre>
+% A é aluno da professora P se P leciona alguma disciplina em que A foi aprovado.
+aluno_de(P, A) :- leciona(P, D), aprovado(A, D).
+</pre>
+
+<p>Escreva as regras no final do programa (parte esquerda) e teste-as com consultas na parte direita.</p>
+
+<p><b>Exercício 14.</b> Adicione a regra <code>aluno_de/2</code> acima ao programa e execute <code>aluno_de(helena, A).</code> Por que alguns nomes aparecem mais de uma vez? Depois, execute <code>aluno_de(P, diego).</code></p>
+
+<p><b>Exercício 15.</b> Transforme a consulta do exercício 13 em uma regra <code>irregular(Aluno, Disciplina)</code>. Teste com <code>irregular(A, D).</code> e com <code>irregular(eva, D).</code></p>
+
+<p><b>Exercício 16.</b> Escreva a regra <code>colegas(A, B)</code>: A e B são alunos diferentes matriculados na mesma disciplina. Quem são os colegas da Eva?</p>
+
+<p><b>Exercício 17 (desafio).</b> Escreva a regra <code>pode_cursar(Aluno, Disciplina)</code>: o aluno ainda não foi aprovado na disciplina e foi aprovado em <b>todos</b> os pré-requisitos dela. Quais disciplinas o Diego pode cursar? E o Bruno?<br>
+Dica: Prolog não tem um "para todo" pronto. "Para todo pré-requisito R de D, A foi aprovado em R" é o mesmo que "<i>não existe</i> pré-requisito R de D em que A <i>não</i> foi aprovado". A negação aceita uma conjunção entre parênteses: <code>\+ ( objetivo1, objetivo2 )</code>.</p>
+
+<h2>5. Fechamento</h2>
+
+<p>Discuta com um colega e responda em poucas linhas:</p>
+<ol>
+  <li>Qual a diferença entre um fato, uma regra e uma consulta?</li>
+  <li>Por que o exercício 3 respondeu <code>false</code>, se o Diego poderia ter cursado Algoritmos I em outra universidade?</li>
+  <li>No exercício 12, a ordem dos objetivos mudou o resultado. Por que isso acontece?</li>
+  <li>Como você representaria, nesta base, a ideia de <i>co-requisito</i> (uma disciplina que deve ser cursada junto com outra)?</li>
+</ol>
+
+<h2>Gabarito</h2>
+
+<details>
+<summary>Clique aqui para abrir o gabarito</summary>
+
+<p><b>Exercício 1.</b> As setas do grafo (pré-requisito → disciplina) são:</p>
+<ul>
+  <li>mat_disc → logica</li>
+  <li>alg1 → alg2</li>
+  <li>alg1 → poo</li>
+  <li>logica → lfa</li>
+  <li>logica → ia</li>
+  <li>alg2 → estrut</li>
+  <li>estrut → bd</li>
+  <li>estrut → compil</li>
+  <li>estrut → ia</li>
+  <li>lfa → compil</li>
+</ul>
+
+<p><b>Exercício 2.</b></p>
+<pre>aprovado(ana, logica).</pre>
+<p>Resposta: <code>true</code>.</p>
+
+<p><b>Exercício 3.</b></p>
+<pre>aprovado(diego, alg1).</pre>
+<p>Resposta: <code>false</code>. Não há esse fato na base, então o Prolog não consegue provar a afirmação. Para o Prolog, só existe o que está na base (mundo fechado).</p>
+
+<p><b>Exercício 4.</b></p>
+<pre>aprovado(bruno, D).</pre>
+<p>3 respostas: <code>mat_disc</code>, <code>alg1</code>, <code>poo</code>.</p>
+
+<p><b>Exercício 5.</b></p>
+<pre>requisito(compil, R).</pre>
+<p>2 respostas: <code>lfa</code>, <code>estrut</code>.</p>
+
+<p><b>Exercício 6.</b></p>
+<pre>requisito(D, alg1).</pre>
+<p>2 respostas: <code>alg2</code>, <code>poo</code>. Não foi preciso um predicado novo. O mesmo predicado responde perguntas nas duas direções, conforme a posição da variável.</p>
+
+<p><b>Exercício 7.</b></p>
+<pre>disciplina(_, Nome, 5).</pre>
+<p>Respostas: <code>'Compiladores'</code> e <code>'Inteligência Artificial'</code>.</p>
+
+<p><b>Exercício 8.</b></p>
+<pre>aprovado(A, logica), aprovado(A, alg2).</pre>
+<p>3 respostas: <code>ana</code>, <code>carla</code>, <code>eva</code>.</p>
+
+<p><b>Exercício 9.</b></p>
+<pre>leciona(helena, D), disciplina(D, Nome, Sem).</pre>
+<p>Matemática Discreta (1), Lógica para Computação (2) e Linguagens Formais e Autômatos (3).</p>
+
+<p><b>Exercício 10.</b></p>
+<pre>leciona(paula, D), aprovado(A, D).</pre>
+<p>Respostas: <code>ana</code> e <code>bruno</code> (em poo) e <code>eva</code> (em bd).</p>
+
+<p><b>Exercício 11.</b></p>
+<pre>
+aprovado(X, lfa), aprovado(Y, lfa).            % inclui X = Y = carla, X = Y = eva
+aprovado(X, lfa), aprovado(Y, lfa), X \= Y.    % (carla, eva) e (eva, carla)
+aprovado(X, lfa), aprovado(Y, lfa), X @&lt; Y.    % somente (carla, eva)
+</pre>
+<p>Sem restrição, aparecem pares de um aluno com ele mesmo. Com <code>\=</code>, cada par aparece duas vezes, em ordens diferentes. Com <code>@&lt;</code>, cada par aparece uma única vez.</p>
+
+<p><b>Exercício 12.</b></p>
+<pre>
+disciplina(D, _, _), \+ leciona(_, D).    % D = compil
+\+ leciona(_, D), disciplina(D, _, _).    % false
+</pre>
+<p>Na segunda versão, <code>D</code> ainda não tem valor quando a negação é avaliada. A pergunta passa a ser "não existe professor que lecione alguma disciplina?", o que é falso. Use <code>\+</code> somente depois que as variáveis dentro dele já tiverem valor.</p>
+
+<p><b>Exercício 13.</b></p>
+<pre>matriculado(A, D), requisito(D, R), \+ aprovado(A, R).</pre>
+<p>2 respostas: <code>bruno</code> em <code>estrut</code> (falta <code>alg2</code>) e <code>carla</code> em <code>compil</code> (falta <code>estrut</code>).</p>
+
+<p><b>Exercício 14.</b> Cada resposta corresponde a uma prova diferente. A Eva, por exemplo, aparece 3 vezes porque foi aprovada em 3 disciplinas da Helena (mat_disc, logica e lfa). O Prolog não elimina repetições automaticamente. A consulta <code>aluno_de(P, diego)</code> responde <code>P = helena</code>.</p>
+
+<p><b>Exercício 15.</b></p>
+<pre>irregular(A, D) :- matriculado(A, D), requisito(D, R), \+ aprovado(A, R).</pre>
+<p><code>irregular(A, D)</code> dá as mesmas respostas do exercício 13. <code>irregular(eva, D)</code> responde <code>false</code>: todas as matrículas da Eva estão regulares.</p>
+
+<p><b>Exercício 16.</b></p>
+<pre>colegas(A, B) :- matriculado(A, D), matriculado(B, D), A \= B.</pre>
+<p><code>colegas(eva, X)</code> responde <code>carla</code> (em compil) e <code>ana</code> (em ia).</p>
+
+<p><b>Exercício 17.</b></p>
+<pre>
+pode_cursar(A, D) :-
+    aluno(A),
+    disciplina(D, _, _),
+    \+ aprovado(A, D),
+    \+ ( requisito(D, R), \+ aprovado(A, R) ).
+</pre>
+<p>Diego pode cursar <code>alg1</code> e <code>logica</code>. Bruno pode cursar <code>alg2</code> e <code>logica</code>.</p>
+
+</details>
+
+</body>
+</html>

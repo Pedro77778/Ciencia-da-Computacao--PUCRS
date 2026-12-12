@@ -1,0 +1,50 @@
+Operações básicas
+Soma de duas matrizes
+Subtração de duas matrizes
+Multiplicação por escalar
+Divisão por escalar
+Multiplicação matricial
+Transposição
+Potenciação da matriz
+Copiar matriz
+Clonar matriz
+Comparar igualdade entre matrizes
+Consultas sobre elementos
+Obter elemento específico
+Alterar elemento específico
+Maior elemento
+Menor elemento
+Média dos elementos
+Soma dos elementos
+Produto dos elementos
+Contar elementos positivos
+Contar elementos negativos
+Contar elementos nulos
+Linhas e colunas
+Soma de uma linha
+Soma de uma coluna
+Média de uma linha
+Média de uma coluna
+Encontrar linha com maior soma
+Encontrar coluna com maior soma
+Trocar duas linhas
+Trocar duas colunas
+Remover linha
+Remover coluna
+Estrutura da matriz
+Número de linhas
+Número de colunas
+Verificar se é quadrada
+Verificar se é identidade
+Verificar se é diagonal
+Verificar se é triangular superior
+Verificar se é triangular inferior
+Verificar se é simétrica
+Verificar se é antissimétrica
+Verificar se é esparsa
+Álgebra linear
+Determinante
+Traço da matriz
+Matriz inversa
+Posto (rank)
+Autovalor dominante

@@ -1,0 +1,127 @@
+<div style="max-width: 960px; margin: 0 auto; color: #252525; font-family: Arial, Helvetica, sans-serif; font-size: 16px; line-height: 1.55;">
+<h2 style="color: #17365d; border-bottom: 3px solid rgb(23, 54, 93); padding-bottom: 8px; text-align: center;">Exercício de POO: Sistema de Reservas de Transporte</h2>
+<div style="background-color: #eef5fb; border-left: 5px solid #2774a6; padding: 12px 16px; margin: 16px 0;">
+<p><strong>Objetivo:</strong> desenvolver uma aplicação Java que explore herança, classe abstrata, interface, polimorfismo, lançamento e tratamento de exceções.</p>
+</div>
+<h3 style="color: #17365d;">Contexto</h3>
+<p>Uma empresa oferece diferentes tipos de transporte. Todos possuem identificação, capacidade e preço-base, mas o valor da viagem é calculado de maneira diferente para cada modalidade.</p>
+<p>O sistema deverá processar reservas utilizando polimorfismo e impedir reservas cuja quantidade de passageiros seja inválida.</p>
+<h3 style="color: #17365d;">1. Classe abstrata <code>Transporte</code></h3>
+<p>Crie a classe abstrata <code>Transporte</code> com os atributos:</p>
+<pre style="overflow-x: auto; background-color: #20242a; color: #f3f3f3; padding: 14px; border-radius: 5px;"><code>private String identificacao;
+private int capacidade;
+private double precoBase;</code></pre>
+<p>A classe deverá possuir:</p>
+<ul>
+<li>construtor;</li>
+<li>métodos de acesso (<em>getters</em>);</li>
+<li>método abstrato <code>calcularValor(int passageiros)</code>;</li>
+<li>método concreto <code>exibirDados()</code>.</li>
+</ul>
+<p>Assinatura sugerida:</p>
+<pre style="overflow-x: auto; background-color: #20242a; color: #f3f3f3; padding: 14px; border-radius: 5px;"><code>public abstract double calcularValor(int passageiros);</code></pre>
+<h3 style="color: #17365d;">2. Interface <code>Reservavel</code></h3>
+<p>Crie a seguinte interface:</p>
+<pre style="overflow-x: auto; background-color: #20242a; color: #f3f3f3; padding: 14px; border-radius: 5px;"><code>public interface Reservavel {
+    void reservar(int passageiros)
+            throws ReservaInvalidaException;
+}</code></pre>
+<h3 style="color: #17365d;">3. Classe <code>Onibus</code></h3>
+<p>Crie a classe <code>Onibus</code>, que deverá:</p>
+<ul>
+<li>herdar de <code>Transporte</code>;</li>
+<li>implementar <code>Reservavel</code>;</li>
+<li>possuir o atributo <code>taxaEmbarque</code>;</li>
+<li>calcular o valor multiplicando o preço-base pela quantidade de passageiros e acrescentando a taxa de embarque;</li>
+<li>rejeitar reservas com menos de um passageiro ou com quantidade superior à sua capacidade.</li>
+</ul>
+<p><strong>Fórmula:</strong></p>
+<pre style="overflow-x: auto; background-color: #f1f1f1; color: #222; padding: 12px; border: 1px solid #ccc; border-radius: 5px;"><code>valor = pre&ccedil;o-base &times; passageiros + taxa de embarque</code></pre>
+<h3 style="color: #17365d;">4. Classe <code>Van</code></h3>
+<p>Crie a classe <code>Van</code>, que deverá:</p>
+<ul>
+<li>herdar de <code>Transporte</code>;</li>
+<li>implementar <code>Reservavel</code>;</li>
+<li>possuir o atributo <code>valorPedagio</code>;</li>
+<li>cobrar o preço-base da viagem, independentemente da quantidade de passageiros;</li>
+<li>acrescentar o valor do pedágio;</li>
+<li>rejeitar reservas com menos de um passageiro ou com quantidade superior à sua capacidade.</li>
+</ul>
+<p><strong>Fórmula:</strong></p>
+<pre style="overflow-x: auto; background-color: #f1f1f1; color: #222; padding: 12px; border: 1px solid #ccc; border-radius: 5px;"><code>valor = pre&ccedil;o-base + ped&aacute;gio</code></pre>
+<h3 style="color: #17365d;">5. Exceção personalizada</h3>
+<p>Crie a exceção:</p>
+<pre style="overflow-x: auto; background-color: #20242a; color: #f3f3f3; padding: 14px; border-radius: 5px;"><code>public class ReservaInvalidaException extends Exception {
+
+    public ReservaInvalidaException(String mensagem) {
+        super(mensagem);
+    }
+}</code></pre>
+<p>O método <code>reservar()</code> deverá lançar essa exceção quando:</p>
+<ul>
+<li>a quantidade de passageiros for menor que 1;</li>
+<li>a quantidade de passageiros superar a capacidade do transporte.</li>
+</ul>
+<p>Exemplo de lançamento:</p>
+<pre style="overflow-x: auto; background-color: #20242a; color: #f3f3f3; padding: 14px; border-radius: 5px;"><code>if (passageiros &lt; 1) {
+    throw new ReservaInvalidaException(
+        &quot;A reserva deve possuir pelo menos um passageiro.&quot;
+    );
+}
+
+if (passageiros &gt; getCapacidade()) {
+    throw new ReservaInvalidaException(
+        &quot;A quantidade de passageiros supera a capacidade.&quot;
+    );
+}</code></pre>
+<h3 style="color: #17365d;">6. Polimorfismo e tratamento das exceções</h3>
+<p>No método <code>main</code>, crie uma lista polimórfica:</p>
+<pre style="overflow-x: auto; background-color: #20242a; color: #f3f3f3; padding: 14px; border-radius: 5px;"><code>List&lt;Transporte&gt; transportes = new ArrayList&lt;&gt;();
+
+transportes.add(
+    new Onibus(&quot;&Ocirc;nibus 01&quot;, 40, 25.00, 15.00)
+);
+
+transportes.add(
+    new Van(&quot;Van 01&quot;, 8, 200.00, 30.00)
+);</code></pre>
+<p>Crie também um vetor contendo diferentes quantidades de passageiros:</p>
+<pre style="overflow-x: auto; background-color: #20242a; color: #f3f3f3; padding: 14px; border-radius: 5px;"><code>int[] passageiros = {30, 10};</code></pre>
+<p>Percorra a lista e tente realizar as reservas. A exceção deverá ser tratada <strong>dentro do laço</strong>, para que uma reserva inválida não impeça o processamento das demais:</p>
+<pre style="overflow-x: auto; background-color: #20242a; color: #f3f3f3; padding: 14px; border-radius: 5px;"><code>for (int i = 0; i &lt; transportes.size(); i++) {
+    Transporte transporte = transportes.get(i);
+
+    try {
+        Reservavel reservavel = (Reservavel) transporte;
+        reservavel.reservar(passageiros[i]);
+
+        double valor =
+            transporte.calcularValor(passageiros[i]);
+
+        transporte.exibirDados();
+        System.out.printf(
+            &quot;Reserva confirmada: R$ %.2f%n&quot;, valor
+        );
+
+    } catch (ReservaInvalidaException e) {
+        System.out.println(
+            &quot;N&atilde;o foi poss&iacute;vel realizar a reserva: &quot;
+            + e.getMessage()
+        );
+    }
+}</code></pre>
+<h3 style="color: #17365d;">7. Teste obrigatório da exceção</h3>
+<p>Depois de testar o programa, altere o vetor para:</p>
+<pre style="overflow-x: auto; background-color: #20242a; color: #f3f3f3; padding: 14px; border-radius: 5px;"><code>int[] passageiros = {45, 10};</code></pre>
+<p>Nesse caso:</p>
+<ul>
+<li>a reserva do ônibus deverá lançar uma exceção, pois sua capacidade é de 40 passageiros;</li>
+<li>a reserva da van também deverá lançar uma exceção, pois sua capacidade é de 8 passageiros;</li>
+<li>o programa deverá apresentar as duas mensagens de erro sem encerrar inesperadamente.</li>
+</ul>
+<div style="background-color: #fff8e8; border: 2px solid #d89b24; padding: 12px 16px; margin-top: 24px;">
+<h3 style="color: #785000; margin-top: 0;">Desafio adicional</h3>
+<p>Acrescente a classe <code>CarroExecutivo</code>, com capacidade máxima de quatro passageiros e adicional de 20% sobre o preço-base.</p>
+<p>O laço de processamento não deverá ser modificado para aceitar essa nova modalidade.</p>
+</div>
+</div>

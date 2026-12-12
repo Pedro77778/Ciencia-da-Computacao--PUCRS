@@ -1,0 +1,21 @@
+#BlueJ class context
+comment0.target=CadastroBichos
+comment1.params=tamanho
+comment1.target=CadastroBichos(int)
+comment2.params=c
+comment2.target=boolean\ adicionaNoVetor(Bicho)
+comment3.params=g
+comment3.target=int\ localizaBicho(Bicho)
+comment4.params=g
+comment4.target=boolean\ removeBicho(Bicho)
+comment5.params=
+comment5.target=void\ imprimeVetor()
+comment6.params=g
+comment6.target=int\ contaBichosBrancos(Bicho[])
+comment7.params=g\ cor
+comment7.target=int\ contaBichosCor(Bicho[],\ java.lang.String)
+comment8.params=
+comment8.target=Bicho[]\ getBicho()
+comment9.params=
+comment9.target=double\ media()
+numComments=10

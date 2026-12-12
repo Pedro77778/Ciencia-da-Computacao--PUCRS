@@ -1,0 +1,17 @@
+{
+    // Reativa o autocompletar tradicional para palavras e comandos simples
+    "editor.quickSuggestions": {
+        "other": "on",
+        "comments": "off",
+        "strings": "off"
+    },
+    "editor.suggestOnTriggerCharacters": true,
+    "editor.suggest.selectionMode": "always",
+
+    // BLOQUEIO DE IA: Desativa sugestões de linhas/blocos inteiros de código em cinza
+    "editor.inlineSuggest.enabled": false,
+    
+    // Mantém os balões de informação de métodos/classes desativados para não poluir
+    "editor.parameterHints.enabled": false,
+    "editor.snippetSuggestions": "none"
+}

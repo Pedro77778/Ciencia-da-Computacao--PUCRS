@@ -1,0 +1,21 @@
+#BlueJ class context
+comment0.target=ProdutoBasico
+comment1.params=nome
+comment1.target=ProdutoBasico(java.lang.String)
+comment2.params=
+comment2.target=java.lang.String\ getNome()
+comment3.params=
+comment3.target=double\ getPreco()
+comment4.params=
+comment4.target=int\ getQuantidade()
+comment5.params=
+comment5.target=boolean\ getDisponivel()
+comment6.params=preco
+comment6.target=void\ setPreco(double)
+comment7.params=quantidade
+comment7.target=void\ adicionarEstoque(int)
+comment8.params=quantidade
+comment8.target=boolean\ vender(int)
+comment9.params=
+comment9.target=java.lang.String\ toString()
+numComments=10

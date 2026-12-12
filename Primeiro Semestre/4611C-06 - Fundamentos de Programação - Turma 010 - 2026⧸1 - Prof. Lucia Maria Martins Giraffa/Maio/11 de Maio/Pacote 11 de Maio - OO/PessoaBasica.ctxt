@@ -1,0 +1,21 @@
+#BlueJ class context
+comment0.target=PessoaBasica
+comment1.params=nome
+comment1.target=PessoaBasica(java.lang.String)
+comment2.params=
+comment2.target=java.lang.String\ getNome()
+comment3.params=
+comment3.target=int\ getIdade()
+comment4.params=
+comment4.target=double\ getAltura()
+comment5.params=
+comment5.target=java.lang.String\ getEmail()
+comment6.params=idade
+comment6.target=void\ setIdade(int)
+comment7.params=altura
+comment7.target=void\ setAltura(double)
+comment8.params=email
+comment8.target=void\ setEmail(java.lang.String)
+comment9.params=
+comment9.target=java.lang.String\ toString()
+numComments=10

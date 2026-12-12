@@ -1,0 +1,23 @@
+#BlueJ class context
+comment0.target=SensorTemperatura
+comment1.params=codigo
+comment1.target=SensorTemperatura(int)
+comment10.params=
+comment10.target=java.lang.String\ toString()
+comment2.params=
+comment2.target=int\ getCodigo()
+comment3.params=
+comment3.target=double\ getTemperatura()
+comment4.params=
+comment4.target=boolean\ getAtivo()
+comment5.params=
+comment5.target=java.lang.String\ getLocal()
+comment6.params=local
+comment6.target=void\ setLocal(java.lang.String)
+comment7.params=
+comment7.target=void\ ativar()
+comment8.params=
+comment8.target=void\ desativar()
+comment9.params=temperatura
+comment9.target=boolean\ registrarTemperatura(double)
+numComments=11

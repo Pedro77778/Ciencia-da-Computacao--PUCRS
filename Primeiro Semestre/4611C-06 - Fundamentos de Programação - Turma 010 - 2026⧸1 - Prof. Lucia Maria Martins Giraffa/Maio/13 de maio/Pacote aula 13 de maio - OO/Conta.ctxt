@@ -1,0 +1,21 @@
+#BlueJ class context
+comment0.target=Conta
+comment1.params=n
+comment1.target=Conta(int)
+comment2.params=
+comment2.target=int\ getNumero()
+comment3.params=
+comment3.target=double\ getSaldo()
+comment4.params=num
+comment4.target=void\ setNumero(int)
+comment5.params=sal
+comment5.target=void\ setSaldo(int)
+comment6.params=valor
+comment6.target=void\ sacar(double)
+comment7.params=valor
+comment7.target=void\ depositar(double)
+comment8.params=destino\ valor
+comment8.target=void\ transferir(Conta,\ double)
+comment9.params=
+comment9.target=java.lang.String\ toString()
+numComments=10

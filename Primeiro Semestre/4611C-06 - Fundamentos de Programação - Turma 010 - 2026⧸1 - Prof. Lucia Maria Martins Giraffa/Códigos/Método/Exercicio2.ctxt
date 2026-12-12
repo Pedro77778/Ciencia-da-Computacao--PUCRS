@@ -1,0 +1,11 @@
+#BlueJ class context
+comment0.target=Exercicio2
+comment1.params=args
+comment1.target=void\ main(java.lang.String[])
+comment2.params=hora\ minuto
+comment2.target=boolean\ horaVal(int,\ int)
+comment3.params=hora\ minuto
+comment3.target=int\ convMin(int,\ int)
+comment4.params=horaI\ minutoI\ horaF\ minutoF
+comment4.target=void\ duracao(int,\ int,\ int,\ int)
+numComments=5

@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ALEST I - Lista com Arranjos</title>
+  <link rel="stylesheet" href="shared/styles.css">
+  <script src="shared/theme.js"></script>
+</head>
+<body>
+  <header class="site-header"><a class="brand" href="index.html">ALEST I - Lista com Arranjos</a></header>
+  <main class="home">
+    <section class="hero">
+      <p class="eyebrow">Algoritmos e Estruturas de Dados I</p>
+      <h1>Lista com Arranjos</h1>
+      <p>Visualizações de operações com listas baseadas em arranjos, incluindo acessos, deslocamentos, capacidade e complexidade.</p>
+    </section>
+
+    <section class="module-section">
+      <div class="section-heading"><span>01</span><div><h2>Inserção e capacidade</h2><p>Operações de inserção e redimensionamento do arranjo.</p></div></div>
+      <div class="lesson-grid">
+        <a class="lesson-card" href="add-element.html">
+          <span class="lesson-number">01.1</span><div class="mini-array append"><i class="used"></i><i class="used"></i><i class="used"></i><i class="write insertion-target"></i><i class="empty"></i></div>
+          <h3>add(element)</h3><p>Inserção ao final, com redimensionamento quando o arranjo está cheio.</p><span class="card-link">Abrir visualização →</span>
+        </a>
+        <a class="lesson-card" href="add-index-element.html">
+          <span class="lesson-number">01.2</span><div class="mini-array insert"><i class="used"></i><i class="write insertion-target"></i><i class="read shift-right"></i><i class="used shift-right"></i><i class="empty"></i></div>
+          <h3>add(index, element)</h3><p>Inserção em uma posição específica, com deslocamento dos elementos para a direita.</p><span class="card-link">Abrir visualização →</span>
+        </a>
+        <a class="lesson-card" href="set-capacity.html">
+          <span class="lesson-number">01.3</span><div class="mini-array capacity"><span class="mini-capacity-row source"><i class="read"></i><i class="read"></i><i class="read"></i><i class="read"></i></span><span class="mini-capacity-row target"><i class="write"></i><i class="write"></i><i class="write"></i><i class="write"></i><i class="empty"></i><i class="empty"></i><i class="empty"></i><i class="empty"></i></span><svg class="mini-flow" viewBox="0 0 260 120" aria-hidden="true"><path class="mini-stroke copy" d="M100 44 C100 58 60 56 60 74"/><polyline class="mini-stroke copy" points="54,68 60,75 66,68"/><path class="mini-stroke copy" d="M122 44 C122 58 82 56 82 74"/><polyline class="mini-stroke copy" points="76,68 82,75 88,68"/><path class="mini-stroke copy" d="M144 44 C144 58 104 56 104 74"/><polyline class="mini-stroke copy" points="98,68 104,75 110,68"/><path class="mini-stroke copy" d="M166 44 C166 58 126 56 126 74"/><polyline class="mini-stroke copy" points="120,68 126,75 132,68"/></svg></div>
+          <h3>setCapacity(newCapacity)</h3><p>Alteração da capacidade por meio da criação, cópia e substituição do arranjo.</p><span class="card-link">Abrir visualização →</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="module-section">
+      <div class="section-heading"><span>02</span><div><h2>Busca e remoção</h2><p>Operações de busca sequencial e remoção com deslocamentos para a esquerda.</p></div></div>
+      <div class="lesson-grid">
+        <a class="lesson-card" href="index-of.html">
+          <span class="lesson-number">02.1</span><div class="mini-array search"><i class="read"></i><i class="read"></i><i class="read"></i><i class="found result-target"></i><i class="used"></i><svg class="mini-flow" viewBox="0 0 260 120" aria-hidden="true"><path class="mini-stroke compare" d="M76 91 H150"/><polyline class="mini-stroke compare" points="144,85 151,91 144,97"/></svg></div>
+          <h3>indexOf(element)</h3><p>Busca linear pelo índice da primeira ocorrência de um valor.</p><span class="card-link">Abrir visualização →</span>
+        </a>
+        <a class="lesson-card" href="remove-by-index.html">
+          <span class="lesson-number">02.2</span><div class="mini-array remove"><i class="used"></i><i class="used"></i><i class="removed removal-target"></i><i class="read shift-left"></i><i class="used shift-left"></i></div>
+          <h3>removeByIndex(index)</h3><p>Remoção por índice, com fechamento da lacuna no arranjo.</p><span class="card-link">Abrir visualização →</span>
+        </a>
+        <a class="lesson-card" href="remove-element.html">
+          <span class="lesson-number">02.3</span><div class="mini-array remove-value"><i class="used"></i><i class="removed read removal-target"></i><i class="read shift-left"></i><i class="used shift-left"></i><i class="used shift-left"></i></div>
+          <h3>remove(element)</h3><p>Busca e remoção da primeira ocorrência de um valor.</p><span class="card-link">Abrir visualização →</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="module-section">
+      <div class="section-heading"><span>03</span><div><h2>Operações compostas</h2><p>Operações de percurso, troca, inserção e remoção combinadas.</p></div></div>
+      <div class="lesson-grid">
+        <a class="lesson-card" href="reverse.html">
+          <span class="lesson-number">03.1</span><div class="mini-array reverse"><i class="write"></i><i class="used"></i><i class="used"></i><i class="used"></i><i class="write"></i><svg class="mini-flow" viewBox="0 0 260 120" aria-hidden="true"><path class="mini-stroke move" d="M82 42 C94 5 166 5 178 42"/><polyline class="mini-stroke move" points="169,36 178,43 180,32"/><path class="mini-stroke move secondary" d="M178 82 C166 111 94 111 82 82"/><polyline class="mini-stroke move secondary" points="91,88 82,81 80,92"/></svg></div>
+          <h3>reverse()</h3><p>Inversão da lista por meio de trocas das extremidades ao centro.</p><span class="card-link">Abrir visualização →</span>
+        </a>
+        <a class="lesson-card" href="add-increasing-order.html">
+          <span class="lesson-number">03.2</span><div class="mini-array ordered"><i class="used"></i><i class="read"></i><i class="write insertion-target"></i><i class="used shift-right"></i><i class="empty"></i><svg class="mini-flow" viewBox="0 0 260 120" aria-hidden="true"><path class="mini-stroke compare" d="M78 91 H106"/><polyline class="mini-stroke compare" points="100,85 107,91 100,97"/></svg></div>
+          <h3>addIncreasingOrder(element)</h3><p>Busca da posição de inserção com manutenção da ordem crescente.</p><span class="card-link">Abrir visualização →</span>
+        </a>
+        <a class="lesson-card" href="count-occurrences.html">
+          <span class="lesson-number">03.3</span><div class="mini-array occurrences"><i class="found"></i><i class="read"></i><i class="found"></i><i class="read"></i><i class="found"></i><svg class="mini-flow" viewBox="0 0 260 120" aria-hidden="true"><path class="mini-stroke compare" d="M76 91 H182"/><polyline class="mini-stroke compare" points="176,85 183,91 176,97"/><circle class="mini-result-dot" cx="82" cy="91" r="3"/><circle class="mini-result-dot" cx="130" cy="91" r="3"/><circle class="mini-result-dot" cx="178" cy="91" r="3"/></svg></div>
+          <h3>countOccurrences(element)</h3><p>Contagem de ocorrências por meio de uma varredura completa.</p><span class="card-link">Abrir visualização →</span>
+        </a>
+        <a class="lesson-card" href="unique.html">
+          <span class="lesson-number">03.4</span><div class="mini-array unique"><i class="read"></i><i class="used"></i><i class="removed removal-target"></i><i class="used"></i><i class="removed removal-target"></i></div>
+          <h3>unique()</h3><p>Remoção de duplicatas com preservação da primeira ocorrência.</p><span class="card-link">Abrir visualização →</span>
+        </a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

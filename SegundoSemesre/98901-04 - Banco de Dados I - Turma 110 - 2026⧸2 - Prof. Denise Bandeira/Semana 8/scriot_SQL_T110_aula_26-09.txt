@@ -1,0 +1,184 @@
+-- =========================================================
+-- CRIAÇÃO DAS TABELAS
+-- =========================================================
+
+-- Criar a tabela de táxis
+CREATE TABLE Taxi (
+    Prefixo       VARCHAR2(4)  PRIMARY KEY,
+    Placa         VARCHAR2(7)  NOT NULL,
+    Marca         VARCHAR2(30),
+    Modelo        VARCHAR2(30),
+    NomeMotorista VARCHAR2(30) NOT NULL,
+    Ano           NUMBER(4)    NOT NULL
+);
+
+-- Criar a tabela de passageiros
+CREATE TABLE Passageiro (
+    CPF                 NUMBER(11)   PRIMARY KEY,
+    Nome                VARCHAR2(30),
+    Email               VARCHAR2(30),
+    Telefone            NUMBER(8),
+    BairroDoPassageiro  VARCHAR2(30)
+);
+
+-- Criar a tabela de corridas
+CREATE TABLE Corrida (
+    Id               NUMBER(6)    PRIMARY KEY,
+    BairroDaPartida  VARCHAR2(30),
+    Valor            NUMBER(5,2),
+    Kms              NUMBER(5),
+    Prefixo          VARCHAR2(4),
+    CPF              NUMBER(11),
+    CONSTRAINT FkCorridaTaxi
+        FOREIGN KEY (Prefixo)
+        REFERENCES Taxi(Prefixo),
+    CONSTRAINT FkCorridaPassageiro
+        FOREIGN KEY (CPF)
+        REFERENCES Passageiro(CPF)
+);
+
+-- =========================================================
+-- CONSULTA DA ESTRUTURA DAS TABELAS
+-- =========================================================
+
+-- Exibir a estrutura da tabela Taxi
+DESCRIBE Taxi;
+
+-- Exibir a estrutura da tabela Passageiro
+DESCRIBE Passageiro;
+
+-- Exibir a estrutura da tabela Corrida
+DESCRIBE Corrida;
+
+-- =========================================================
+-- INSERÇÃO DOS DADOS
+-- =========================================================
+
+-- Inserir os táxis
+INSERT INTO Taxi VALUES ('1111', 'VBH8875', 'Ford', 'Fiesta', 'Luciano', 2009);
+INSERT INTO Taxi VALUES ('2222', 'HGT6890', 'Renault', 'Sandero', 'Denise', 2010);
+INSERT INTO Taxi VALUES ('3333', 'WOL8877', 'Renault', 'Duster', 'Eduardo', 2015);
+INSERT INTO Taxi VALUES ('4444', 'HJO3899', 'Ford', 'Ka', 'Jair', 1998); 
+
+-- Inserir os passageiros
+INSERT INTO Passageiro VALUES (55555555, 'Carla', 'carla@carla', 51515151, 'Floresta');
+INSERT INTO Passageiro VALUES (66666666, 'Ana', 'ana@ana', 61616161, 'Higienopolis');
+INSERT INTO Passageiro VALUES (77777777, 'Pedro', 'pedro@pedro', 71717171, 'Higienopolis');
+INSERT INTO Passageiro VALUES (88888888, 'Denise', 'denise@denise', 71717171, 'Higienopolis');
+
+-- Inserir as corridas
+INSERT INTO Corrida VALUES (202020, 'Floresta', 16, 10, '1111', 55555555);
+INSERT INTO Corrida VALUES (212121, 'Floresta', 19, 13, '2222', 66666666); 
+INSERT INTO Corrida VALUES (313131, 'Higienopolis', 15, 9, '1111', 55555555);
+INSERT INTO Corrida VALUES (414141, 'Rio Branco', 40, 70, '3333', 66666666);
+INSERT INTO Corrida VALUES (919191, 'Sao Joao', 8, 10, '1111', 55555555);
+INSERT INTO Corrida VALUES (515151, 'Higienopolis', 12, 8, '3333', 77777777);
+INSERT INTO Corrida VALUES (616161, 'Floresta', 40, 70, '4444', 88888888);
+INSERT INTO Corrida VALUES (717171, 'Sao Joao', 22, 15, '1111', 66666666);
+INSERT INTO Corrida VALUES (818181, 'Auxiliadora', 30, 25, '3333', 66666666);
+
+-- Confirmar as inserções
+COMMIT;
+
+-- =========================================================
+-- CONSULTA DOS DADOS
+-- =========================================================
+
+-- Exibir todos os táxis cadastrados
+SELECT *
+FROM Taxi;
+
+-- Exibir todos os passageiros cadastrados
+SELECT *
+FROM Passageiro;
+
+-- Exibir todas as corridas cadastradas
+SELECT *
+FROM Corrida;
+
+-- =========================================================
+-- ATUALIZAÇÃO DOS DADOS
+-- =========================================================
+
+-- Alterar a placa do táxi de prefixo 4444
+UPDATE Taxi
+SET Placa = 'XYZ2345'
+WHERE Prefixo = '4444';
+
+-- Alterar a placa, a marca e o modelo do táxi de prefixo 4444
+UPDATE Taxi
+SET Placa  = 'XYZ2345',
+    Marca  = 'Renault',
+    Modelo = 'Duster'
+WHERE Prefixo = '4444';
+
+-- Alterar o nome do passageiro de CPF 77777777
+UPDATE Passageiro
+SET Nome = 'Denise'
+WHERE CPF = 77777777;
+
+-- Confirmar as atualizações
+COMMIT;
+
+-- =========================================================
+-- EXCLUSÃO DOS DADOS
+-- =========================================================
+
+-- Excluir todas as corridas realizadas pelo táxi de prefixo 1111
+-- As corridas precisam ser excluídas antes do táxi por causa da chave estrangeira
+DELETE FROM Corrida
+WHERE Prefixo = '1111';
+
+-- Excluir o táxi de prefixo 1111
+DELETE FROM Taxi
+WHERE Prefixo = '1111';
+
+-- Confirmar as exclusões
+COMMIT;
+
+-- =========================================================
+-- CONSULTAS
+-- =========================================================
+
+-- Exibir o prefixo, a placa e o ano acrescido de 10
+-- de todos os táxis cadastrados
+SELECT Prefixo AS Taxi,
+       Placa,
+       Ano + 10 AS Futuro
+FROM Taxi;
+
+-- Exibir, sem repetição e em ordem decrescente,
+-- os prefixos dos táxis que realizaram corridas
+SELECT DISTINCT Prefixo
+FROM Corrida
+ORDER BY Prefixo DESC;
+
+-- Exibir o prefixo dos táxis e a quantidade de corridas realizadas,
+-- considerando apenas os táxis que fizeram mais de uma corrida
+SELECT Prefixo,
+       COUNT(*) AS QuantidadeDeCorridas
+FROM Corrida
+GROUP BY Prefixo
+HAVING COUNT(*) > 1;
+
+-- Exibir cada nome e a quantidade de passageiros que possuem esse nome
+SELECT Nome,
+       COUNT(*) AS QuantidadeDePassageiros
+FROM Passageiro
+GROUP BY Nome;
+
+-- Exibir os dados das corridas e os nomes dos respectivos passageiros
+SELECT C.*,
+       P.Nome
+FROM Corrida C,
+     Passageiro P
+WHERE C.CPF = P.CPF;
+
+-- Exibir os dados das corridas e os nomes dos respectivos passageiros
+-- utilizando INNER JOIN
+SELECT C.*,
+       P.Nome
+FROM Corrida C
+INNER JOIN Passageiro P
+    ON C.CPF = P.CPF;
+

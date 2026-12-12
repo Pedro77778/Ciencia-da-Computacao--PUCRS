@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=ExemploSwitch
+comment1.params=args
+comment1.target=void\ main(java.lang.String[])
+comment2.params=dia
+comment2.target=java.lang.String\ diaSemana(int)
+comment3.params=m
+comment3.target=java.lang.String\ mes(int)
+comment4.params=d
+comment4.target=java.lang.String\ digito(int)
+comment5.params=e
+comment5.target=java.lang.String\ estacao(int)
+numComments=6

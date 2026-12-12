@@ -1,0 +1,19 @@
+#BlueJ class context
+comment0.target=Ingresso
+comment1.params=evento\ preco
+comment1.target=Ingresso(java.lang.String,\ double)
+comment2.params=
+comment2.target=java.lang.String\ getEvento()
+comment3.params=
+comment3.target=double\ getPreco()
+comment4.params=
+comment4.target=boolean\ getVendido()
+comment5.params=
+comment5.target=java.lang.String\ getComprador()
+comment6.params=comprador
+comment6.target=boolean\ vender(java.lang.String)
+comment7.params=
+comment7.target=boolean\ cancelarVenda()
+comment8.params=
+comment8.target=java.lang.String\ toString()
+numComments=9

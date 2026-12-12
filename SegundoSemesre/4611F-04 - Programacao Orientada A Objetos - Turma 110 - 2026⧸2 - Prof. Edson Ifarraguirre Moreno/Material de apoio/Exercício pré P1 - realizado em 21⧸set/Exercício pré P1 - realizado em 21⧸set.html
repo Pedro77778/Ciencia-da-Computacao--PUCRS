@@ -1,0 +1,158 @@
+<main>
+<h1>Exercício de POO: Sistema de Pagamentos</h1>
+<div class="intro">
+<p><strong>Tempo estimado:</strong> até 60 minutos.</p>
+<p><strong>Objetivo:</strong> desenvolver uma pequena aplicação Java que explore herança, classes abstratas, interfaces, polimorfismo e exceções.</p>
+</div>
+<h2>Contexto</h2>
+<p>Uma loja aceita pagamentos por Pix e cartão de crédito. Todos os pagamentos possuem um valor e um titular, mas cada modalidade calcula sua taxa de maneira diferente.</p>
+<p>O sistema deverá processar diferentes formas de pagamento utilizando polimorfismo e rejeitar pagamentos com dados inválidos.</p>
+<h2>Requisitos</h2>
+<ol>
+<li>
+<p>Crie a classe abstrata <code>Pagamento</code> com os atributos:</p>
+<pre><code>private String titular;
+private double valor;</code></pre>
+<p>A classe deverá possuir:</p>
+<ul>
+<li>construtor;</li>
+<li>métodos de acesso (getters);</li>
+<li>método abstrato <code>calcularTaxa()</code>;</li>
+<li>método concreto <code>calcularTotal()</code>, que retorna o valor acrescido da taxa;</li>
+<li>método <code>exibirResumo()</code>.</li>
+</ul>
+</li>
+<li>
+<p>Crie a interface <code>Autenticavel</code>:</p>
+<pre><code>public interface Autenticavel {
+    boolean autenticar();
+}</code></pre>
+</li>
+<li>
+<p>Crie duas subclasses de <code>Pagamento</code>:</p>
+<p><strong>PagamentoPix</strong></p>
+<ul>
+<li>possui uma chave Pix;</li>
+<li>não cobra taxa;</li>
+<li>implementa <code>Autenticavel</code>;</li>
+<li>considera válida uma chave que não seja nula nem vazia.</li>
+</ul>
+<p><strong>PagamentoCartao</strong></p>
+<ul>
+<li>possui o número do cartão e a quantidade de parcelas;</li>
+<li>cobra uma taxa de 2% do valor;</li>
+<li>acrescenta mais 1% para cada parcela além da primeira;</li>
+<li>implementa <code>Autenticavel</code>;</li>
+<li>considera válido um cartão cujo número tenha exatamente 16 caracteres.</li>
+</ul>
+</li>
+<li>
+<p>Crie a exceção personalizada:</p>
+<pre><code>public class PagamentoInvalidoException extends Exception</code></pre>
+</li>
+<li>
+<p>Crie, na classe <code>ProcessadorPagamento</code>, o método:</p>
+<pre><code>public void processar(Pagamento pagamento)
+        throws PagamentoInvalidoException</code></pre>
+<p>O método deverá:</p>
+<ul>
+<li>verificar se o pagamento implementa <code>Autenticavel</code>;</li>
+<li>realizar a autenticação;</li>
+<li>lançar <code>PagamentoInvalidoException</code> caso a autenticação falhe;</li>
+<li>imprimir o resumo do pagamento quando ele for válido.</li>
+</ul>
+</li>
+<li>
+<p>No método <code>main</code>, crie diferentes pagamentos e armazene-os em uma coleção:</p>
+<pre><code>List&lt;Pagamento&gt; pagamentos = new ArrayList&lt;&gt;();</code></pre>
+<p>Percorra a lista, processe cada pagamento e trate individualmente as exceções.</p>
+</li>
+</ol>
+<h2>Código inicial para o método <code>main</code></h2>
+<pre><code>import java.util.ArrayList;
+import java.util.List;
+
+public class Main {
+    public static void main(String[] args) {
+        List&lt;Pagamento&gt; pagamentos = new ArrayList&lt;&gt;();
+
+        pagamentos.add(
+            new PagamentoPix(&quot;Ana&quot;, 200.00, &quot;ana@email.com&quot;)
+        );
+
+        pagamentos.add(
+            new PagamentoCartao(
+                &quot;Carlos&quot;, 500.00, &quot;1234567890123456&quot;, 3
+            )
+        );
+
+        pagamentos.add(
+            new PagamentoCartao(
+                &quot;Marina&quot;, 150.00, &quot;1234&quot;, 1
+            )
+        );
+
+        ProcessadorPagamento processador =
+                new ProcessadorPagamento();
+
+        for (Pagamento pagamento : pagamentos) {
+            try {
+                processador.processar(pagamento);
+            } catch (PagamentoInvalidoException e) {
+                System.out.println(
+                    &quot;Pagamento recusado: &quot; + e.getMessage()
+                );
+            }
+        }
+    }
+}</code></pre>
+<h2>Resultado conceitual esperado</h2>
+<p>Para cada objeto, a chamada ao processador será a mesma:</p>
+<pre><code>processador.processar(pagamento);</code></pre>
+<p>Entretanto, o comportamento deverá variar conforme o tipo concreto:</p>
+<ul>
+<li>Pix: taxa igual a zero;</li>
+<li>cartão válido: taxa calculada de acordo com a quantidade de parcelas;</li>
+<li>cartão inválido: lançamento e tratamento da exceção.</li>
+</ul>
+<h2>Conceitos explorados</h2>
+<table>
+<thead>
+<tr>
+<th>Conceito</th>
+<th>Aplicação</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Herança</td>
+<td><code>PagamentoPix</code> e <code>PagamentoCartao</code> herdam de <code>Pagamento</code>.</td>
+</tr>
+<tr>
+<td>Classe abstrata</td>
+<td><code>Pagamento</code> define estado e comportamento comuns.</td>
+</tr>
+<tr>
+<td>Interface</td>
+<td>As modalidades implementam <code>Autenticavel</code>.</td>
+</tr>
+<tr>
+<td>Polimorfismo</td>
+<td>A lista armazena diferentes subclasses por meio do tipo <code>Pagamento</code>.</td>
+</tr>
+<tr>
+<td>Exceções</td>
+<td>Pagamentos inválidos provocam uma exceção personalizada.</td>
+</tr>
+<tr>
+<td>Sobrescrita</td>
+<td>Cada modalidade implementa seu próprio método <code>calcularTaxa()</code>.</td>
+</tr>
+</tbody>
+</table>
+<div class="challenge">
+<h2>Desafio adicional</h2>
+<p>Caso conclua a atividade antes do tempo, crie a classe <code>PagamentoBoleto</code>, com taxa fixa de R$ 3,50 e autenticação baseada em um código de 10 caracteres.</p>
+<p>O método da classe <code>ProcessadorPagamento</code> não deverá ser modificado para aceitar a nova modalidade.</p>
+</div>
+</main>

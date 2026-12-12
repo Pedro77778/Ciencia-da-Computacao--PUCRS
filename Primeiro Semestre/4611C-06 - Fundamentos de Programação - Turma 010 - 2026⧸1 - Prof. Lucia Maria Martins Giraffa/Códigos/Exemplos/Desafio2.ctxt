@@ -1,0 +1,14 @@
+#BlueJ class context
+comment0.target=Desafio2
+comment0.text=\r\n\ Elabore\ um\ programa\ que\ permita\ comparar\ a\ capacidade\ de\ armazenamento\ de\ diferentes\ s\u00F3lidos\ geom\u00E9tricos,\ com\ o\ objetivo\ de\ identificar\ em\ qual\ deles\ cabe\ mais\ l\u00EDquido.\r\n\ O\ programa\ deve\ considerar\ quatro\ tipos\ de\ s\u00F3lidos\:\ esfera,\ paralelep\u00EDpedo,\ pir\u00E2mide\ e\ cone.\ \r\n\ Crie\ m\u00E9todos\ espec\u00EDficos\ para\ calcular\ o\ volume\ de\ cada\ s\u00F3lido,\ utilizando\ as\ f\u00F3rmulas\ matem\u00E1ticas\ correspondentes.\r\n\ Utilize\ os\ seguintes\ valores\ para\ as\ dimens\u00F5es\ dos\ s\u00F3lidos\:\r\n\ \ Para\ a\ esfera,\ considere\ raio\ igual\ a\ 3\ unidades.\r\n\ \ \ \ Para\ o\ paralelep\u00EDpedo,\ considere\ comprimento\ igual\ a\ 4\ unidades,\ largura\ igual\ a\ 3\ unidades\ e\ altura\ igual\ a\ 5\ unidades.\r\n\ \ \ \ Para\ a\ pir\u00E2mide,\ considere\ base\ retangular\ com\ comprimento\ 4\ unidades,\ largura\ 3\ unidades\ e\ altura\ igual\ a\ 6\ unidades.\r\n\ \ \ \ Para\ o\ cone,\ considere\ raio\ da\ base\ igual\ a\ 3\ unidades\ e\ altura\ igual\ a\ 5\ unidades.\r\n\ \ O\ programa\ deve\ calcular\ o\ volume\ de\ cada\ s\u00F3lido\ por\ meio\ de\ m\u00E9todos\ separados,\ exibir\ os\ valores\ encontrados\r\n\ Ao\ final,\ informar\ qual\ deles\ possui\ maior\ capacidade\ de\ armazenamento\ de\ l\u00EDquido.\r\n\ N\u00E3o\ \u00E9\ necess\u00E1rio\ realizar\ entrada\ de\ dados\ pelo\ teclado,\ podendo\ os\ valores\ serem\ definidos\ diretamente\ no\ programa\r\n\ \r\n\ Atencao\:\ O\ volume\ indica\ quanto\ espa\u00E7o\ um\ objeto\ ocupa.\r\n\ \ \ \ Como\ usamos\ tr\u00EAs\ medidas\ (comprimento,\ largura\ e\ altura),\ o\ resultado\ fica\ em\ unidade\ c\u00FAbica.\r\nS\ \ \ e\ usamos\ cent\u00EDmetros,\ o\ volume\ ser\u00E1\ em\ cent\u00EDmetros\ c\u00FAbicos\ (cm\u00B3).\r\n
+comment1.params=args
+comment1.target=void\ main(java.lang.String[])
+comment2.params=raio
+comment2.target=double\ volumeEsfera(double)
+comment3.params=comprimento\ largura\ altura
+comment3.target=double\ volumeParalelepipedo(double,\ double,\ double)
+comment4.params=comprimentoBase\ larguraBase\ altura
+comment4.target=double\ volumePiramide(double,\ double,\ double)
+comment5.params=raio\ altura
+comment5.target=double\ volumeCone(double,\ double)
+numComments=6

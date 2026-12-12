@@ -1,0 +1,6 @@
+#BlueJ class context
+comment0.target=Exemplo1
+comment0.text=\r\n\ \ *\ \r\n\ IDEIA\ PRINCIPAL\:\r\n\ 1.\ Primeiro\ olhar\ o\ MES\r\n\ 2.\ Se\ for\ o\ MES\ IGUAL,\ olhar\ o\ DIA\r\n
+comment1.params=args
+comment1.target=void\ main(java.lang.String[])
+numComments=2

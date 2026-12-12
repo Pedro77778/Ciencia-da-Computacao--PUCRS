@@ -1,0 +1,21 @@
+#BlueJ class context
+comment0.target=ContaComTitular
+comment1.params=numero\ titular
+comment1.target=ContaComTitular(int,\ java.lang.String)
+comment2.params=
+comment2.target=int\ getNumero()
+comment3.params=
+comment3.target=java.lang.String\ getTitular()
+comment4.params=
+comment4.target=double\ getSaldo()
+comment5.params=
+comment5.target=boolean\ getAtiva()
+comment6.params=valor
+comment6.target=void\ depositar(double)
+comment7.params=valor
+comment7.target=boolean\ sacar(double)
+comment8.params=
+comment8.target=boolean\ encerrarConta()
+comment9.params=
+comment9.target=java.lang.String\ toString()
+numComments=10

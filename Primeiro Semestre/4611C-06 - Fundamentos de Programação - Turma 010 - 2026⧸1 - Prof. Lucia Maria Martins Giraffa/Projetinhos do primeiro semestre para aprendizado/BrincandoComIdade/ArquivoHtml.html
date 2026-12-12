@@ -1,0 +1,73 @@
+<!DOCTYPE html> <!-- Avisa ao navegador que este é um documento HTML5 moderno  -->
+<html lang="pt-br"> <!-- Define que o idioma da página é o Português do Brasil -->
+
+<head> <!-- Início da 'cabeça' da página, onde ficam as configurações invisíveis -->
+    <meta charset="UTF-8"> <!-- Permite que o navegador entenda acentos e símbolos como 'ç' ou 'á'  -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Faz o site caber direitinho na tela do celular e do PC -->
+      <title>BioCalculadora Pro</title>  <!-- É o texto que aparece lá em cima, na aba do navegador  -->
+     
+    <script src="https://cdn.tailwindcss.com"></script> <!-- Puxa as ferramentas de design prontas para deixar o site bonito -->
+</head> <!-- Fim das configurações de bastidores  -->
+
+<body class="bg-slate-900 text-white flex flex-col items-center py-10">  <!-- O corpo do site: fundo azul escuro, letras brancas e tudo centralizado  -->
+
+    <header class="text-center mb-10"> <!-- Início do topo da página --> 
+        <h1 class="text-4xl font-extrabold bg-clip-text text-transparent bg-gradient-to-r from-blue-400 to-emerald-400">BioCalculadora</h1>  <!-- Título principal com letras grandes e cores degradê --> 
+        <p class="text-slate-400 mt-2">Descubra o que o tempo diz sobre você.</p>  <!-- Subtítulo em cinza claro com um espaço de 8px acima dele  -->
+    </header>  <!-- Fim do topo da página --> 
+
+    <main class="w-full max-w-4xl px-4">  <!-- Área principal limitada para não ficar larga demais em telas grandes  -->
+        
+        <div class="bg-slate-800 p-6 rounded-2xl shadow-xl border border-slate-700 mb-8">  <!-- Caixa escura arredondada com sombra e borda fina  -->
+            <div class="flex flex-col md:flex-row gap-4 items-end">  <!-- Alinha os itens em coluna no celular e em linha no computador  -->
+                
+                <div class="flex-1 w-full">  <!-- Uma caixa que cresce para ocupar o espaço disponível --> 
+                    <label class="block text-sm font-medium mb-2 text-slate-300">Sua Data de Nascimento</label>  <!-- Texto explicativo sobre o campo de entrada  -->
+                    <input type="date" id="dataNascimento" class="w-full bg-slate-700 border border-slate-600 rounded-lg px-4 py-2 outline-none">  <!-- O campo de calendário para o usuário escolher a data  -->
+                </div>
+
+                <button onclick="processarDados()" class="bg-blue-600 hover:bg-blue-500 text-white font-bold py-2 px-8 rounded-lg transition-all">Analisar</button>  <!-- Botão azul que brilha ao passar o mouse e executa a função de cálculo --> 
+            </div>
+        </div>
+
+        <div id="resultados" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">  <!-- Cria uma grade automática: 1 coluna no celular, 2 ou 3 no PC  -->
+            
+            <div class="bg-slate-800 p-5 rounded-xl border-l-4 border-blue-500">  <!-- Cartão com uma borda grossa azul na esquerda --> 
+                <h3 class="text-slate-400 text-sm uppercase font-bold">Idade Real</h3>  <!-- Título do cartão em letras maiúsculas e pequenas  -->
+                <p id="resIdade" class="text-2xl font-semibold">-- anos</p>  <!-- Local onde o Java vai escrever a idade final --> 
+            </div>
+
+            <div class="bg-slate-800 p-5 rounded-xl border-l-4 border-purple-500">  <!-- Cartão com borda roxa na esquerda --> 
+                <h3 class="text-slate-400 text-sm uppercase font-bold">Signo</h3>  <!-- Título do cartão de signo --> 
+                <p id="resSigno" class="text-2xl font-semibold">--</p>  <!-- Local onde o Java vai escrever o nome do signo --> 
+            </div>
+
+            <div class="bg-slate-800 p-5 rounded-xl border-l-4 border-red-500">  <!-- Cartão com borda vermelha na esquerda  -->
+                <h3 class="text-slate-400 text-sm uppercase font-bold">Batimentos Cardíacos</h3>  <!-- Título do cartão de batimentos --> 
+                <p id="resBatimentos" class="text-2xl font-semibold">--</p>  <!-- Local onde o Java vai colocar o número de batimentos --> 
+            </div>
+
+            <div class="bg-slate-800 p-5 rounded-xl border-l-4 border-emerald-500">  <!-- Cartão com borda verde na esquerda --> 
+                <h3 class="text-slate-400 text-sm uppercase font-bold">Dias de Jornada</h3>  <!-- Título do cartão de dias vividos --> 
+                <p id="resDias" class="text-2xl font-semibold">-- dias</p>  <!-- Local onde o Java vai escrever o total de dias  -->
+            </div>
+
+            <div class="bg-slate-800 p-5 rounded-xl border-l-4 border-yellow-500 md:col-span-2">  <!-- Cartão largo que ocupa 2 espaços no computador  -->
+                <h3 class="text-slate-400 text-sm uppercase font-bold">Nesta idade, os gênios...</h3>  <!-- Título do cartão de curiosidades --> 
+                <p id="resGenios" class="text-lg italic mt-2 text-slate-300">Insira sua data para descobrir.</p>  <!-- Local onde o Java vai contar a história do gênio  -->
+            </div>
+
+        </div>
+    </main>
+
+    <script> // Início da área de comandos lógicos (JavaScript) ; 
+        function processarDados() 
+        //  Cria a função chamada 'processarDados' 
+        { 
+            const data = document.getElementById('dataNascimento').value; // Pega a data que o usuário escolheu e salva na memória 
+            if(!data) return alert("Selecione uma data!"); // Se não houver data, para tudo e mostra um alerta na tela 
+            console.log("Data capturada: " + data); // Mostra a data no painel de controle do navegador para teste 
+        }
+    </script>  <!-- Fim da área de comandos lógicos -->
+</body>  <!-- Fim do corpo visual da página --> 
+</html>  <!-- Fim definitivo do arquivo HTML --> 
