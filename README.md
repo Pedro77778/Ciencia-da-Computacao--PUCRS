@@ -9,7 +9,6 @@ Aqui estão organizados materiais de apoio, planos de ensino e conteúdos introd
 ---
 
 ## 🎯 Objetivo do Repositório
-
 A transição para o ensino superior em Computação pode ser desafiadora. Este acervo existe exclusivamente para:
 - Ajudar calouros e estudantes a entenderem o que é cobrado no início da graduação.
 - Permitir que outras pessoas **adiantem** estudos no seu próprio ritmo.
