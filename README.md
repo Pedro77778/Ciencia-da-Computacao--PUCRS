@@ -2,7 +2,7 @@
 
 # 📚 Acervo de Estudos — Ciência da Computação 
 
-Repositório público criado com o **único objetivo de acelerar os estudos** de estudantes de **Ciência da Computação** (ou áreas correlatas) que desejam revisar conteúdos, consultar ementas ou adiantar matérias durante a graduação.
+Repositório público criado com o **único objetivo de acelerar os estudos** de estudantes de **Ciência da Computação** (ou Engenharia da Computação e outras áreas correlatas) que desejam revisar conteúdos, consultar ementas ou **adiantar** matérias durante a graduação.
 
 Aqui estão organizados materiais de apoio, planos de ensino e conteúdos introdutórios referentes aos dois primeiros semestres do curso.
 
@@ -12,15 +12,17 @@ Aqui estão organizados materiais de apoio, planos de ensino e conteúdos introd
 
 A transição para o ensino superior em Computação pode ser desafiadora. Este acervo existe exclusivamente para:
 - Ajudar calouros e estudantes a entenderem o que é cobrado no início da graduação.
-- Permitir que outras pessoas adiantem estudos no seu próprio ritmo.
+- Permitir que outras pessoas **adiantem** estudos no seu próprio ritmo.
 - Centralizar planos de ensino e materiais base de forma organizada e acessível.
+- Pessoas que tem interesse em Ciência da computação poderem estudar Ciência da computação sem burocracia.
+
 
 ---
 
 ## 📂 Estrutura
 
-- `01-primeiro-semestre/` — Planos de ensino, slides e materiais das disciplinas do 1º semestre.
-- `02-segundo-semestre/` — Planos de ensino, slides e materiais das disciplinas do 2º semestre.
+- `Primeiro Semestre/` — Planos de ensino, slides e materiais das disciplinas do 1º semestre.
+- `Segundo Semestre/` — Planos de ensino, slides e materiais das disciplinas do 2º semestre.
 
 *(Sinta-se à vontade para abrir uma Issue ou Pull Request caso encontre algum link quebrado ou arquivo fora de ordem.)*
 
